@@ -57,3 +57,7 @@ Output executable:
 - Portfolio values are saved in `portfolio_data.json` (created at runtime).
 - Export file is written as `dividend_summary_all_tickers.xlsx` in the app folder.
 - If dividend fetch fails, app keeps running and shows a failure status.
+
+## Screenshot
+
+![YieldMax Dashboard](assets/dashboard.png)
