@@ -13,7 +13,7 @@ Tkinter desktop app to track YieldMax ticker positions, fetch latest Group 2 div
 
 ## Project Files
 
-- `yieldmax_pro_app_3.py` — main application
+- `yieldmax_dividend_payout.py` — main application
 - `requirements.txt` — runtime Python dependencies
 - `requirements-build.txt` — runtime + PyInstaller build dependencies
 
@@ -30,7 +30,7 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
-python3 yieldmax_pro_app_3.py
+python3 yieldmax_dividend_payout.py
 ```
 
 ## Build Executable (PyInstaller)
@@ -44,7 +44,7 @@ pip install -r requirements-build.txt
 Build single-file executable:
 
 ```bash
-pyinstaller --onefile --windowed --name YieldMaxDashboard yieldmax_pro_app_3.py
+pyinstaller --onefile --windowed --name YieldMaxDashboard yieldmax_dividend_payout.py
 ```
 
 Output executable:
